@@ -2,7 +2,7 @@
 
 # Create-Market Modpack
 
-A Minecraft modpack where every player runs a company. It is built on Create. Follow the quests to new machines, or mass-produce goods for 231 Factory Goals, from planks to cars and rocket engines.
+A Minecraft modpack where every player runs a company. It is built on Create. Follow the quests to new machines, or mass-produce goods for 232 Factory Goals, from planks to cars and rocket engines.
 
 **This is alpha 0.17.0, an early test version.** We checked that it starts and opens a new world, but nobody has really played it yet. Expect rough edges.
 
