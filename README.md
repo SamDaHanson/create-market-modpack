@@ -4,9 +4,9 @@
 
 A Minecraft modpack where every player runs a company. It is built on Create. Follow the quests to new machines, or mass-produce goods for 232 Factory Goals, from planks to cars and rocket engines.
 
-**This is alpha 0.18.0, an early test version.** We checked that it starts and opens a new world, but nobody has really played it yet. Expect rough edges.
+**This is alpha 0.18.1, an early test version.** We have only played its first steps. Expect rough edges.
 
-- [Download the pack file](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-0.18.0-alpha.mrpack) (22 MB)
+- [Download the pack file](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-0.18.1-alpha.mrpack) (22 MB)
 - [How to set it up, step by step](https://claude.ai/artifact/Tdj6Gws1TXvSmdBvX1hmmG#play)
 
 ## This test version keeps a play log
@@ -16,6 +16,13 @@ It helps us balance the pack. It writes down coins, quests, goods, choices, scre
 - **It is sent nowhere.** It stays in the world’s own folder (`playlog`). On a server, that is the server’s folder.
 - **`/playlog off` switches it off**, in singleplayer or as an operator on a server.
 - `/coins` shows your coins. F6 or `/mark` marks a moment as fun, boring or confusing.
+
+## Fixed in alpha 0.18.1
+
+**If you have 0.18.0, please update, and update your server too.** Your world carries over.
+
+- Farming could crash the game: planting a crop or opening the Farmer's Almanac could close the world.
+- The light was dark and flickered right after loading a world.
 
 ## New in alpha 0.18.0
 
