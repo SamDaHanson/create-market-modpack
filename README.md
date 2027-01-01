@@ -4,9 +4,9 @@
 
 A Minecraft modpack where every player runs a company. It is built on Create. Follow the quests to new machines, or mass-produce goods for 231 Factory Goals, from planks to cars and rocket engines.
 
-**This is alpha 0.16.0, an early test version.** We checked that it starts and opens a new world, but nobody has really played it yet. Expect rough edges.
+**This is alpha 0.17.0, an early test version.** We checked that it starts and opens a new world, but nobody has really played it yet. Expect rough edges.
 
-- [Download the pack file](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-0.16.0-alpha.mrpack) (22 MB)
+- [Download the pack file](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-0.17.0-alpha.mrpack) (22 MB)
 - [How to set it up, step by step](https://claude.ai/artifact/Tdj6Gws1TXvSmdBvX1hmmG#play)
 
 ## This test version keeps a play log
@@ -17,7 +17,14 @@ It helps us balance the pack. It writes down coins, quests, goods, choices, scre
 - **`/playlog off` switches it off**, in singleplayer or as an operator on a server.
 - `/coins` shows your coins. F6 or `/mark` marks a moment as fun, boring or confusing.
 
-The play log is the only change since alpha 0.15.0.
+## New in alpha 0.17.0
+
+- **Company Book:** free from your Company Desk from company level 2. It shows your whole company, wherever you are.
+- **Market Tablet:** live prices, price graphs and recent trades in your hand. It comes with the perk that was called Long view.
+- **Smelting with a fan now needs fuel.** Put a Blaze Burner in front of the fan and keep it fed. Lava no longer smelts.
+- **Storm brew is a perk now.** Once you unlock it, your rum casks can become Storm Rum. Ships you build yourself count too.
+- The Bar’s fifth star needs 4 Neon Tubes.
+- Price graphs always show the normal price.
 
 ## New in alpha 0.15.0
 
@@ -28,15 +35,17 @@ Hills, crossings, several trucks on one road and several players are not tested 
 
 ## Before you play
 
-- **Worlds from alpha 0.14.0 and 0.15.0 lose nothing.** Make a copy first anyway. A world from 0.12.1 may open, but we haven’t tried it, and its buildings lose some stars until a Logo Plate hangs in the room, so a new world is best. Worlds from 0.10.2 and older only work in their old pack.
+- **Worlds from alpha 0.14.0, 0.15.0 and 0.16.0 keep going.** Make a copy first. If you smelt with a fan and lava, swap the lava for a fed Blaze Burner. Rum casks on the way only become Storm Rum if you have the perk Storm brew when they arrive. Bars with five stars keep them. A world from 0.12.1 may open, but we haven’t tried it, and its buildings lose some stars until a Logo Plate hangs in the room, so a new world is best. Worlds from 0.10.2 and older only work in their old pack.
 - **If you run a server, update it too.** The server and every player need this version.
 - **Give the game 8 GB of memory** (8192 MB in the Modrinth App). You need a computer with 16 GB, and Minecraft: Java Edition.
 - **Press F8 to turn the shaders off** if the game runs slowly.
-- The app downloads the other mods, about 895 MB, when you import the file.
+- The app downloads the other mods, about 896 MB, when you import the file.
 
 The shaders are [Complementary Unbound](https://modrinth.com/shader/complementary-unbound) by EminGT.
 
 ## Older versions
+
+[Alpha 0.16.0](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-0.16.0-alpha.mrpack) (22 MB)
 
 [Alpha 0.15.0](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-0.15.0-alpha.mrpack) (22 MB)
 
