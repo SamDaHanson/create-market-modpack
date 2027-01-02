@@ -4,9 +4,9 @@
 
 A Minecraft modpack where every player runs a company. It is built on Create. Follow the quests to new machines, or mass-produce goods for 233 Factory Goals, from planks to cars and rocket engines.
 
-**This is alpha 0.20.0, an early test version.** It had a short check only, and nobody has really played it yet. Expect rough edges.
+**This is alpha 0.20.1, an early test version.** It had a short check only, and nobody has really played it yet. Expect rough edges.
 
-- [Download the pack file](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-0.20.0-alpha.mrpack) (23 MB)
+- [Download the pack file](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-0.20.1-alpha.mrpack) (23 MB)
 - [How to set it up, step by step](https://claude.ai/artifact/Tdj6Gws1TXvSmdBvX1hmmG#play)
 
 ## This test version keeps a play log
@@ -17,10 +17,10 @@ It helps us balance the pack. It writes down coins, quests, goods, choices, scre
 - **`/playlog off` switches it off**, in singleplayer or as an operator on a server.
 - `/coins` shows what you earned. F6 or `/mark` marks a moment as fun, boring or confusing.
 
-## New in alpha 0.20.0
+## New in alpha 0.20
 
 - **One balance:** coins are a number now, shown above your inventory. Sales, quests, villagers and shops all use it. Pay a friend on the Accounts page of your Company Desk, even while they are offline.
-- **Deliveries start at your Warehouse.** You can only pack there, and distances count from it. Customers are 1,500 to 20,000 blocks away, depending on its stars. Every 1,000 blocks add 30% of what the goods are worth.
+- **Deliveries start at your Warehouse.** You can only pack there, and distances count from it. Customers are 1,500 to 20,000 blocks away, depending on its stars. Far trips pay much more: goods worth 100 coins pay about 147 over 1,500 blocks, 205 over 5,000 and 730 over 20,000.
 - **Two kinds of orders:** some customers order again and again, and notes marked One-time come once. New offers come every season, and an order you accepted has no time limit.
 - **Docks and platforms** take deliveries at sea and in the sky.
 - **Fewer buildings in the world**, farther apart. Castles and other hostile places no longer order.
@@ -75,14 +75,14 @@ Hills, crossings, several trucks on one road and several players are not tested 
 
 ## Before you play
 
-- **Worlds from alpha 0.19.0 keep going**, with your coins, company, quests and buildings. Import the new file as a new pack in the app, then copy your world’s folder from `saves` of the old one to `saves` of the new one. Keep a copy somewhere safe, and don’t open it in the old version afterwards.
+- **Worlds from alpha 0.19.0 and 0.20.0 keep going**, with your coins, company, quests and buildings. Import the new file as a new pack in the app, then copy your world’s folder from `saves` of the old one to `saves` of the new one. Keep a copy somewhere safe, and don’t open it in the old version afterwards.
 - **What changes in that world:**
   - Coins you carry go into your balance at once. Coins in chests go in when you take them out.
   - **Crops in the wrong land stop growing at once**, and greenhouses stop unless your company has the perk Greenhouse license. Look at your farms first.
   - You need a Warehouse to pack and deliver. You can build one at company level 2. Deliveries you accepted stay and pay as agreed.
   - Hostile places stop ordering, unless a company already delivered there.
   - New buildings and ore amounts come only in land nobody has visited. Infinite blocks you know stay.
-- **Older worlds:** those from 0.14.0 to 0.18.1 should keep going too, but we haven’t tried them with 0.20.0. Make a copy first. If you come from 0.16.0 or older and smelt with a fan and lava, swap the lava for a fed Blaze Burner. Worlds from 0.12.1 and older are best left in their old pack.
+- **Older worlds:** those from 0.14.0 to 0.18.1 should keep going too, but we haven’t tried them with this version. Make a copy first. If you come from 0.16.0 or older and smelt with a fan and lava, swap the lava for a fed Blaze Burner. Worlds from 0.12.1 and older are best left in their old pack.
 - **Known problem:** at the Company Desk, the button Move up covers part of the line about its cost.
 - **Not tried in the game yet:** sky platforms, bigger orders and several players.
 - **If you run a server, update it too.** The server and every player need this version.
