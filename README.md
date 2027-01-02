@@ -4,9 +4,9 @@
 
 A Minecraft modpack where every player runs a company. It is built on Create. Follow the quests to new machines, or mass-produce goods for 233 Factory Goals, from planks to cars and rocket engines.
 
-**This is alpha v1.0.1, a test version.** It had a short check only, and nobody has really played it yet. Expect rough edges.
+**This is alpha v1.1, a test version.** It had a short check only, and nobody has really played it yet. Expect rough edges.
 
-- [Download the pack file](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-1.0.1-alpha.mrpack) (23 MB)
+- [Download the pack file](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-1.1.0-alpha.mrpack) (23 MB)
 - [How to set it up, step by step](https://claude.ai/artifact/Tdj6Gws1TXvSmdBvX1hmmG#play)
 
 ## This test version keeps a play log
@@ -16,6 +16,13 @@ It helps us balance the pack. It writes down coins, quests, goods, choices, scre
 - **It is sent nowhere.** It stays in the world’s own folder (`playlog`). On a server, that is the server’s folder.
 - **`/playlog off` switches it off**, in singleplayer or as an operator on a server.
 - `/coins` shows what you earned. F6 or `/mark` marks a moment as fun, boring or confusing.
+
+## New in alpha v1.1
+
+- **More small places order from you.** 44 new houses, huts, treehouses and libraries, built by the mod [AdoraBuild: Structures](https://modrinth.com/mod/adorabuild-structures). Villages are a little rarer, and they order from up to 10,000 blocks away.
+- **One-time places come and go.** Crashed aircraft, camps and ships turn up when a company near them gets their order, and leave when it is done.
+- **Red lights mark the free spots:** lamp posts on land, buoys on the water, small balloons in the sky. Nobody can build or dig there. Walk, sail or fly past one once to get its orders. It also has to be in reach of your Warehouse.
+- A new quest, Lights in the Wild.
 
 ## New in alpha v1.0.1
 
@@ -92,8 +99,9 @@ Hills, crossings, several trucks on one road and several players are not tested 
 
 ## Before you play
 
-- **Worlds from alpha v1.0 and older keep going**, with your coins, company, quests and buildings. We tried one from 0.19.0. Import the new file as a new pack in the app, then copy your world’s folder from `saves` of the old one to `saves` of the new one. Keep a copy somewhere safe, and don’t open it in the old version afterwards.
-- Coming from v1.0, only the offers from void markets go away. You can still finish one you have taken.
+- **Worlds from alpha v1.0.1 and older keep going**, with your coins, company, quests and buildings. We tried one from 0.19.0. Import the new file as a new pack in the app, then copy your world’s folder from `saves` of the old one to `saves` of the new one. Keep a copy somewhere safe, and don’t open it in the old version afterwards.
+- The new small places only stand in land nobody has explored yet. Red lights also come up in land you know, and what you built is left alone. Wrecks, camps and ships that stand now stay and order once.
+- Coming from v1.0, the offers from void markets go away. You can still finish one you have taken.
 - **What changes in a world from 0.20.1 or older:**
   - **Don’t update while a rocket is in the air.** Lava no longer burns in rocket engines.
   - **Trains without fuel stop.** Put coal or another fuel in a chest on the train.
@@ -108,7 +116,7 @@ Hills, crossings, several trucks on one road and several players are not tested 
   - Hostile places stop ordering, unless a company already delivered there.
   - New buildings and ore amounts come only in land nobody has visited. Infinite blocks you know stay.
 - Make a copy first if your world is from 0.14.0 to 0.18.1, because we haven’t tried those. Worlds from 0.12.1 and older are best left in their old pack.
-- **Not tried yet:** several players, a rocket’s flight, a real balloon or train trip, and most late machines with their new recipes.
+- **Not tried yet:** several players at one spot, a real flight to a balloon, a rocket’s flight, a real balloon or train trip, and most late machines with their new recipes.
 - **If you run a server, update it too.** The server and every player need this version.
 - **Give the game 8 GB of memory** (8192 MB in the Modrinth App). You need a computer with 16 GB, and Minecraft: Java Edition.
 - **Press F8 to turn the shaders off** if the game runs slowly.
