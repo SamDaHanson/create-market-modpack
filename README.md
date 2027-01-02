@@ -4,9 +4,9 @@
 
 A Minecraft modpack where every player runs a company. It is built on Create. Follow the quests to new machines, or mass-produce goods for 233 Factory Goals, from planks to cars and rocket engines.
 
-**This is alpha v1.0, a test version.** It had a short check only, and nobody has played it yet. Expect rough edges.
+**This is alpha v1.0.1, a test version.** It had a short check only, and nobody has really played it yet. Expect rough edges.
 
-- [Download the pack file](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-1.0.0-alpha.mrpack) (23 MB)
+- [Download the pack file](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-1.0.1-alpha.mrpack) (23 MB)
 - [How to set it up, step by step](https://claude.ai/artifact/Tdj6Gws1TXvSmdBvX1hmmG#play)
 
 ## This test version keeps a play log
@@ -16,6 +16,11 @@ It helps us balance the pack. It writes down coins, quests, goods, choices, scre
 - **It is sent nowhere.** It stays in the world’s own folder (`playlog`). On a server, that is the server’s folder.
 - **`/playlog off` switches it off**, in singleplayer or as an operator on a server.
 - `/coins` shows what you earned. F6 or `/mark` marks a moment as fun, boring or confusing.
+
+## New in alpha v1.0.1
+
+- **A clearer Settler’s Atlas:** nothing lies on the map any more. Point at a land, and a list shows its ores, plants and animals, from +++ for a lot to + for a little. Blue means a chance of an infinite block. Press an ore, plant or animal below the map, and its lands light up.
+- **Void markets no longer order deliveries.** Selling and buying there is as before.
 
 ## New in alpha v1.0
 
@@ -87,8 +92,9 @@ Hills, crossings, several trucks on one road and several players are not tested 
 
 ## Before you play
 
-- **Worlds from alpha 0.20.1 and older keep going**, with your coins, company, quests and buildings. We tried one from 0.19.0. Import the new file as a new pack in the app, then copy your world’s folder from `saves` of the old one to `saves` of the new one. Keep a copy somewhere safe, and don’t open it in the old version afterwards.
-- **What changes in that world:**
+- **Worlds from alpha v1.0 and older keep going**, with your coins, company, quests and buildings. We tried one from 0.19.0. Import the new file as a new pack in the app, then copy your world’s folder from `saves` of the old one to `saves` of the new one. Keep a copy somewhere safe, and don’t open it in the old version afterwards.
+- Coming from v1.0, only the offers from void markets go away. You can still finish one you have taken.
+- **What changes in a world from 0.20.1 or older:**
   - **Don’t update while a rocket is in the air.** Lava no longer burns in rocket engines.
   - **Trains without fuel stop.** Put coal or another fuel in a chest on the train.
   - **Steam engines over a campfire, lava or magma stop.** Put a Blaze Burner under the boiler and feed it.
