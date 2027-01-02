@@ -4,9 +4,9 @@
 
 A Minecraft modpack where every player runs a company. It is built on Create. Follow the quests to new machines, or mass-produce goods for 233 Factory Goals, from planks to cars and rocket engines.
 
-**This is alpha 0.20.1, an early test version.** It had a short check only, and nobody has really played it yet. Expect rough edges.
+**This is alpha v1.0, a test version.** It had a short check only, and nobody has played it yet. Expect rough edges.
 
-- [Download the pack file](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-0.20.1-alpha.mrpack) (23 MB)
+- [Download the pack file](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-1.0.0-alpha.mrpack) (23 MB)
 - [How to set it up, step by step](https://claude.ai/artifact/Tdj6Gws1TXvSmdBvX1hmmG#play)
 
 ## This test version keeps a play log
@@ -16,6 +16,18 @@ It helps us balance the pack. It writes down coins, quests, goods, choices, scre
 - **It is sent nowhere.** It stays in the world’s own folder (`playlog`). On a server, that is the server’s folder.
 - **`/playlog off` switches it off**, in singleplayer or as an operator on a server.
 - `/coins` shows what you earned. F6 or `/mark` marks a moment as fun, boring or confusing.
+
+## New in alpha v1.0
+
+- **Everything needs real fuel.** Trains, hot air balloons, rocket engines, jets, self-driving trucks and kitchen stoves run on fuel, and horse mills on feed. A steam engine needs a burning Blaze Burner. Wind and water stay free.
+- **No free smelting.** A fan smelts and cooks only through a burner that burns fuel.
+- **Recipes use many more metals**, such as nickel for the Blaze Burner, and platinum, tungsten or titanium for late machines.
+- **Customers grow.** Every finished delivery raises that customer by one level, from 1 to 10. Higher levels order more, and dearer goods.
+- **Familiar customers** make about three quarters of the recurring offers.
+- **One-time orders** grow with your company.
+- **Village roads are protected**, and so are houses that other mods add to a village.
+- **Pay a friend:** click the coin at the top right of the Company Desk or Company Book.
+- New prices for everything, and two new quests. There are 1,682 now.
 
 ## New in alpha 0.20
 
@@ -75,16 +87,22 @@ Hills, crossings, several trucks on one road and several players are not tested 
 
 ## Before you play
 
-- **Worlds from alpha 0.19.0 and 0.20.0 keep going**, with your coins, company, quests and buildings. Import the new file as a new pack in the app, then copy your world’s folder from `saves` of the old one to `saves` of the new one. Keep a copy somewhere safe, and don’t open it in the old version afterwards.
+- **Worlds from alpha 0.20.1 and older keep going**, with your coins, company, quests and buildings. We tried one from 0.19.0. Import the new file as a new pack in the app, then copy your world’s folder from `saves` of the old one to `saves` of the new one. Keep a copy somewhere safe, and don’t open it in the old version afterwards.
 - **What changes in that world:**
-  - Coins you carry go into your balance at once. Coins in chests go in when you take them out.
+  - **Don’t update while a rocket is in the air.** Lava no longer burns in rocket engines.
+  - **Trains without fuel stop.** Put coal or another fuel in a chest on the train.
+  - **Steam engines over a campfire, lava or magma stop.** Put a Blaze Burner under the boiler and feed it.
+  - Balloons that are burning get 20 minutes, then they need fuel. Steering jets, bee ports and horse mills need their first fuel or feed.
+  - Fans behind a campfire stop smelting and cooking, and straw burners on lava go out.
+  - Your finished deliveries count, so old customers start at the level they have earned.
+- **If your world is from 0.19.0 or older, these change too:**
   - **Crops in the wrong land stop growing at once**, and greenhouses stop unless your company has the perk Greenhouse license. Look at your farms first.
   - You need a Warehouse to pack and deliver. You can build one at company level 2. Deliveries you accepted stay and pay as agreed.
+  - Coins you carry go into your balance at once. Coins in chests go in when you take them out.
   - Hostile places stop ordering, unless a company already delivered there.
   - New buildings and ore amounts come only in land nobody has visited. Infinite blocks you know stay.
-- **Older worlds:** those from 0.14.0 to 0.18.1 should keep going too, but we haven’t tried them with this version. Make a copy first. If you come from 0.16.0 or older and smelt with a fan and lava, swap the lava for a fed Blaze Burner. Worlds from 0.12.1 and older are best left in their old pack.
-- **Known problem:** at the Company Desk, the button Move up covers part of the line about its cost.
-- **Not tried in the game yet:** sky platforms, bigger orders and several players.
+- Make a copy first if your world is from 0.14.0 to 0.18.1, because we haven’t tried those. Worlds from 0.12.1 and older are best left in their old pack.
+- **Not tried yet:** several players, a rocket’s flight, a real balloon or train trip, and most late machines with their new recipes.
 - **If you run a server, update it too.** The server and every player need this version.
 - **Give the game 8 GB of memory** (8192 MB in the Modrinth App). You need a computer with 16 GB, and Minecraft: Java Edition.
 - **Press F8 to turn the shaders off** if the game runs slowly.
@@ -93,6 +111,8 @@ Hills, crossings, several trucks on one road and several players are not tested 
 The shaders are [Complementary Unbound](https://modrinth.com/shader/complementary-unbound) by EminGT.
 
 ## Older versions
+
+[Alpha 0.20.1](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-0.20.1-alpha.mrpack) (23 MB)
 
 [Alpha 0.19.0](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-0.19.0-alpha.mrpack) (23 MB)
 
