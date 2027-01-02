@@ -2,11 +2,11 @@
 
 # Create-Market Modpack
 
-A Minecraft modpack where every player runs a company. It is built on Create. Follow the quests to new machines, or mass-produce goods for 232 Factory Goals, from planks to cars and rocket engines.
+A Minecraft modpack where every player runs a company. It is built on Create. Follow the quests to new machines, or mass-produce goods for 233 Factory Goals, from planks to cars and rocket engines.
 
-**This is alpha 0.19.0, an early test version.** It had a short check only, and nobody has really played it yet. Expect rough edges.
+**This is alpha 0.20.0, an early test version.** It had a short check only, and nobody has really played it yet. Expect rough edges.
 
-- [Download the pack file](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-0.19.0-alpha.mrpack) (23 MB)
+- [Download the pack file](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-0.20.0-alpha.mrpack) (23 MB)
 - [How to set it up, step by step](https://claude.ai/artifact/Tdj6Gws1TXvSmdBvX1hmmG#play)
 
 ## This test version keeps a play log
@@ -15,7 +15,19 @@ It helps us balance the pack. It writes down coins, quests, goods, choices, scre
 
 - **It is sent nowhere.** It stays in the world’s own folder (`playlog`). On a server, that is the server’s folder.
 - **`/playlog off` switches it off**, in singleplayer or as an operator on a server.
-- `/coins` shows your coins. F6 or `/mark` marks a moment as fun, boring or confusing.
+- `/coins` shows what you earned. F6 or `/mark` marks a moment as fun, boring or confusing.
+
+## New in alpha 0.20.0
+
+- **One balance:** coins are a number now, shown above your inventory. Sales, quests, villagers and shops all use it. Pay a friend on the Accounts page of your Company Desk, even while they are offline.
+- **Deliveries start at your Warehouse.** You can only pack there, and distances count from it. Customers are 1,500 to 20,000 blocks away, depending on its stars. Every 1,000 blocks add 30% of what the goods are worth.
+- **Two kinds of orders:** some customers order again and again, and notes marked One-time come once. New offers come every season, and an order you accepted has no time limit.
+- **Docks and platforms** take deliveries at sea and in the sky.
+- **Fewer buildings in the world**, farther apart. Castles and other hostile places no longer order.
+- **Ore by land:** every land has its own ores, at 75%, 40% or 20% of regular Minecraft. Infinite blocks are farther apart.
+- **Crops grow only in their own lands**, and every seed says where. Greenhouses need the perk Greenhouse license.
+- **Pin** a quest or a Factory Goal, and its progress stays on the right of your screen.
+- New perk: Far customers. There are 175 now. Side orders are gone, and their goods sell as before.
 
 ## New in alpha 0.19.0
 
@@ -63,10 +75,16 @@ Hills, crossings, several trucks on one road and several players are not tested 
 
 ## Before you play
 
-- **Worlds from alpha 0.18.0 and 0.18.1 keep going**, with your coins, company, quests and buildings. Import the new file as a new pack in the app, then copy your world’s folder from `saves` of the old one to `saves` of the new one. Don’t open it in the old version afterwards.
-- **What changes in that world:** a main quest you skipped must be done before later ones open. The market hides goods until their quest is done, and finished quests bring their goods right away. Orchards outside the jungle slow down in spring and autumn and stop in winter. The perk Full racks now needs fabrics. Only land nobody has visited gets fewer structures.
-- **Known problem:** where two villages grew into each other, some blocks can still be broken.
-- **Worlds from alpha 0.14.0 to 0.17.0** should keep going too, but we haven’t tried them with 0.19.0. Make a copy first. Ore that was already at your start stays. If you come from 0.16.0 or older and smelt with a fan and lava, swap the lava for a fed Blaze Burner. Rum casks on the way only become Storm Rum if you have the perk Storm brew when they arrive. Bars with five stars keep them. A world from 0.12.1 may open, but we haven’t tried it, and its buildings lose some stars until a Logo Plate hangs in the room, so a new world is best. Worlds from 0.10.2 and older only work in their old pack.
+- **Worlds from alpha 0.19.0 keep going**, with your coins, company, quests and buildings. Import the new file as a new pack in the app, then copy your world’s folder from `saves` of the old one to `saves` of the new one. Keep a copy somewhere safe, and don’t open it in the old version afterwards.
+- **What changes in that world:**
+  - Coins you carry go into your balance at once. Coins in chests go in when you take them out.
+  - **Crops in the wrong land stop growing at once**, and greenhouses stop unless your company has the perk Greenhouse license. Look at your farms first.
+  - You need a Warehouse to pack and deliver. You can build one at company level 2. Deliveries you accepted stay and pay as agreed.
+  - Hostile places stop ordering, unless a company already delivered there.
+  - New buildings and ore amounts come only in land nobody has visited. Infinite blocks you know stay.
+- **Older worlds:** those from 0.14.0 to 0.18.1 should keep going too, but we haven’t tried them with 0.20.0. Make a copy first. If you come from 0.16.0 or older and smelt with a fan and lava, swap the lava for a fed Blaze Burner. Worlds from 0.12.1 and older are best left in their old pack.
+- **Known problem:** at the Company Desk, the button Move up covers part of the line about its cost.
+- **Not tried in the game yet:** sky platforms, bigger orders and several players.
 - **If you run a server, update it too.** The server and every player need this version.
 - **Give the game 8 GB of memory** (8192 MB in the Modrinth App). You need a computer with 16 GB, and Minecraft: Java Edition.
 - **Press F8 to turn the shaders off** if the game runs slowly.
@@ -75,6 +93,8 @@ Hills, crossings, several trucks on one road and several players are not tested 
 The shaders are [Complementary Unbound](https://modrinth.com/shader/complementary-unbound) by EminGT.
 
 ## Older versions
+
+[Alpha 0.19.0](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-0.19.0-alpha.mrpack) (23 MB)
 
 [Alpha 0.18.1](https://github.com/SamDaHanson/create-market-modpack/raw/main/Create-Market-Modpack-0.18.1-alpha.mrpack) (22 MB)
 
